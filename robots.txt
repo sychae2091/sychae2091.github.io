@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sychae2091.github.io/sitemap-index.xml
